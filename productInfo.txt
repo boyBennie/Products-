@@ -1,0 +1,5 @@
+Product info 
+product num -1011
+product name -opm volume 1
+price - R200
+product type-manga

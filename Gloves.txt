@@ -1,0 +1,5 @@
+Product info 
+product num -1015
+product name -BoxingGloves
+price - R2000
+product type-Gloves

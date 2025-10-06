@@ -1,0 +1,5 @@
+Product info 
+product num -1014
+product name -hat
+price - R200
+product type-hat

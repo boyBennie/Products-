@@ -1,0 +1,5 @@
+Product info 
+product num -1013
+product name -ps5
+price - R6000
+product type-Gaming

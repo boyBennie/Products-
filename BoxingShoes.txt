@@ -1,0 +1,5 @@
+Product info 
+product num -1012
+product name -Boxing shoes
+price - R2000
+product type-Shoes
